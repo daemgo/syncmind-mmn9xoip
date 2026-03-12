@@ -1,0 +1,95 @@
+{
+  "profile": {
+    "companyName": "宜昌长机科技有限责任公司",
+    "shortName": "",
+    "isListed": false,
+    "stockCode": "",
+    "website": "",
+    "industry": "机械制造",
+    "subIndustry": "机械设备/工业自动化（推测）",
+    "scale": "小型/中型（假设）",
+    "mainBusiness": "未知（根据名称推测为机械制造类）",
+    "products": [],
+    "targetCustomers": [],
+    "businessModel": "",
+    "rating": "",
+    "tags": ["信息受限", "待验证"],
+
+    "summary": "民企 · 机械制造/科技 · 规模未知 · 信息有限",
+
+    "registration": {
+      "foundedDate": "",
+      "registeredCapital": "",
+      "paidInCapital": "",
+      "ownershipType": "有限责任公司（民企）",
+      "branches": {
+        "count": "",
+        "locations": []
+      },
+      "legalRisks": "",
+      "operatingAnomalies": "",
+      "penalties": "",
+      "summary": "无法获取工商信息"
+    },
+
+    "policyAnalysis": {
+      "isSpecialized": false,
+      "isDigitalTransformation": false,
+      "isESG": false,
+      "isHighTech": false,
+      "policySupportLevel": "",
+      "leverageStrategy": ""
+    },
+
+    "timing": {
+      "currentPhase": "",
+      "evidence": "",
+      "entryStrategy": ""
+    },
+
+    "creditRisk": {
+      "legalRisk": "",
+      "operationalRisk": "",
+      "creditRating": "",
+      "warnings": [],
+      "salesAdvice": ""
+    },
+
+    "organization": {
+      "type": "",
+      "decisionChain": "",
+      "keyPersons": [],
+      "salesStrategy": ""
+    },
+
+    "strategy": {
+      "phase": "",
+      "growthStage": "",
+      "competitivePosition": "",
+      "digitalMaturity": "",
+      "analysisPath": "Path B（信息有限）",
+      "informationQuality": "低",
+      "expansionSignals": [],
+      "contractionSignals": [],
+      "riskSignals": []
+    },
+
+    "techStack": {
+      "current": [],
+      "inferred": ["推测：Excel + 微信 + 简单财务软件（行业通用假设）"],
+      "maturity": "",
+      "direction": ""
+    },
+
+    "keyMetrics": [],
+
+    "metadata": {
+      "createdAt": "2026-03-12",
+      "updatedAt": "2026-03-12",
+      "createdBy": "AI",
+      "version": "1.0",
+      "sources": [],
+      "confidence": 25
+    }
+  }
+}
